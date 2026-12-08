@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our wedding</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@300;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="toran" aria-hidden="true"></div>
+    <p>श्री गणेशाय नमः</p>
+    <p>Together with our families, we invite you to our wedding</p>
+    <h1 id="names"></h1>
+    <p id="when"></p>
+    <p id="countdown" aria-label="Time left"></p>
+  </header>
+  <main>
+    <section id="gallery-section" hidden><h2>Our moments</h2><div id="gallery"></div></section>
+    <section><h2>Celebrations</h2><ol id="events"></ol></section>
+    <section>
+      <h2>Will you join us?</h2>
+      <p id="rsvp-by"></p>
+      <form id="rsvp">
+        <label>Full name <input name="name" required></label>
+        <label>Email <input name="email" type="email" required></label>
+        <label>Attendance <select name="attending"><option>Yes, I’ll be there</option><option>Sorry, I can’t</option></select></label>
+        <label>Number of guests <input name="guests" type="number" min="1" max="10" value="1"></label>
+        <button>Send RSVP</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>॥ शुभ विवाह ॥</footer>
+  <button id="music" hidden>Play music</button>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
