@@ -37,7 +37,7 @@ window.WEDDING_CONFIG = {
   footerText: "19th – 20th February · Ekatra Garden and Resort, Indore",
   rsvpLabel: "RSVP",
   rsvpSubmitLabel: "Submit RSVP",
-  rsvpEndpoint: "",
+  rsvpEndpoint: "https://script.google.com/macros/s/AKfycbw5G_MXU0Jpb_1KkDsw1l36p51YbW2Z8iuFg0bIYoupcw15o8XmsuPzc8kZAOJCyRHc/exec",
   scheduleEvents: {
     dayOne: [
       { time: "1:00 PM", title: "Engagement", description: "Ring Ceremony", side: "left", accent: "#d7799a" },
