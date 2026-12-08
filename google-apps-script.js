@@ -6,7 +6,7 @@ Deploy this file through Google Apps Script as a Web App:
 4. Copy the Web App URL ending in /exec into config.js as rsvpEndpoint.
 */
 
-const SPREADSHEET_ID = "1mk12PWOVb2i88QLigjW_o2NaNmQCpvwi3xKfQgJqH6E";
+const SPREADSHEET_ID = "1Ms4Gw1Vv25axZxvkQXlAOVtes1l1AiQfv5sUKuNNGdQ";
 const SHEET_NAME = "Sheet1";
 
 function doPost(event) {
