@@ -47,6 +47,19 @@ Object.entries(config.scheduleEvents || {}).forEach(([dayKey, events]) => {
     title?.classList.add("event-title");
   });
 });
+
+const calendarLink = document.getElementById("calendar-wedding");
+if (calendarLink && config.calendarStart && config.calendarEnd) {
+  const params = new URLSearchParams({
+    action: "TEMPLATE",
+    text: `${config.personOne} & ${config.personTwo} — Wedding Celebration`,
+    dates: `${config.calendarStart.replace(/-/g, "")}/${config.calendarEnd.replace(/-/g, "")}`,
+    details: "Wedding invitation: " + config.dayOneDate + " and " + config.dayTwoDate,
+    location: config.locationLabel
+  });
+  calendarLink.href = `https://calendar.google.com/calendar/render?${params.toString()}`;
+}
+
 setText("family-one-label", config.familyOneLabel);
 setText("family-two-label", config.familyTwoLabel);
 setText("family-one-detail", config.familyOneDetail);

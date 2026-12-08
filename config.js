@@ -8,6 +8,8 @@ window.WEDDING_CONFIG = {
   locationLabel: "Ekatra Garden and Resort, Indore",
   locationUrl: "https://maps.app.goo.gl/54KnjCUQ99yh41Yi9",
   countdownDate: "2027-02-19T09:00:00+05:30",
+  calendarStart: "2027-02-19",
+  calendarEnd: "2027-02-21",
   musicFile: "assets/music/wedding-music.mp3",
   momentsEyebrow: "The Moments",
   momentsTitle: "A love, in frames",
@@ -40,13 +42,13 @@ window.WEDDING_CONFIG = {
   rsvpEndpoint: "https://script.google.com/macros/s/AKfycbw5G_MXU0Jpb_1KkDsw1l36p51YbW2Z8iuFg0bIYoupcw15o8XmsuPzc8kZAOJCyRHc/exec",
   scheduleEvents: {
     dayOne: [
-      { time: "1:00 PM", title: "Engagement", description: "Ring Ceremony", side: "left", accent: "#d7799a" },
-      { time: "5:00 PM", title: "Haldi", description: "Fun games, music, and phoolo ki haldi", side: "right", accent: "#f4b52f" },
-      { time: "9:00 PM", title: "Sangeet", description: "Music, dance, and DJ night", side: "left", accent: "#5798d2" }
+      { time: "1:00 PM", title: "Engagement", description: "Ring Ceremony", side: "left", accent: "#d7799a", start: "2027-02-19T13:00:00+05:30", durationMinutes: 120 },
+      { time: "5:00 PM", title: "Haldi", description: "Fun games, music, and phoolo ki haldi", side: "right", accent: "#f4b52f", start: "2027-02-19T17:00:00+05:30", durationMinutes: 120 },
+      { time: "9:00 PM", title: "Sangeet", description: "Music, dance, and DJ night", side: "left", accent: "#5798d2", start: "2027-02-19T21:00:00+05:30", durationMinutes: 180 }
     ],
     dayTwo: [
-      { time: "1:00 PM", title: "Wedding Ceremony", description: "Mangalashtak, Saat phere, Varmala", side: "right", accent: "#d85d4f" },
-      { time: "9:00 PM", title: "Reception", description: "Gala Dinner", side: "left", accent: "#62a27b" }
+      { time: "1:00 PM", title: "Wedding Ceremony", description: "Mangalashtak, Saat phere, Varmala", side: "right", accent: "#d85d4f", start: "2027-02-20T13:00:00+05:30", durationMinutes: 180 },
+      { time: "9:00 PM", title: "Reception", description: "Gala Dinner", side: "left", accent: "#62a27b", start: "2027-02-20T21:00:00+05:30", durationMinutes: 180 }
     ]
   }
 };
