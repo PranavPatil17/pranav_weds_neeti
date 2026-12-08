@@ -121,23 +121,40 @@ music.play().catch(() => setMusicState(false));
 
 const rsvpForm = document.getElementById("rsvp-form");
 if (rsvpForm) {
+  const nameInput = document.getElementById("name");
+  const mobileInput = document.getElementById("mobile");
   const submitButton = document.getElementById("rsvp-submit");
   const status = document.getElementById("rsvp-status");
+
+  nameInput.addEventListener("input", () => {
+    nameInput.value = nameInput.value.toUpperCase().replace(/[^A-Z ]/g, "");
+  });
+
+  mobileInput.addEventListener("input", () => {
+    mobileInput.value = mobileInput.value.replace(/[^0-9]/g, "");
+  });
 
   rsvpForm.addEventListener("submit", async event => {
     event.preventDefault();
 
     const formData = new FormData(rsvpForm);
     const payload = {
-      name: String(formData.get("name") || "").trim(),
-      mobile: String(formData.get("mobile") || "").trim(),
-      attendance: String(formData.get("attendance") || "no")
+      name: String(formData.get("name") || "").trim().toUpperCase().replace(/[^A-Z ]/g, ""),
+      mobile: String(formData.get("mobile") || "").replace(/[^0-9]/g, ""),
+      attendance: formData.get("attendance") === "true"
     };
 
     status.className = "text-center text-sm text-cream/70";
 
-    if (!payload.name || !payload.mobile) {
-      status.textContent = "Please enter your name and mobile number.";
+    if (!/^[A-Z][A-Z ]*$/.test(payload.name)) {
+      status.textContent = "Name must contain only capital letters and spaces.";
+      nameInput.focus();
+      return;
+    }
+
+    if (!/^[0-9]{10,15}$/.test(payload.mobile)) {
+      status.textContent = "Mobile number must contain 10 to 15 digits only.";
+      mobileInput.focus();
       return;
     }
 

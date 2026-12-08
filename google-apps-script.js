@@ -17,23 +17,29 @@ function doPost(event) {
 
   try {
     const payload = JSON.parse(event.postData.contents);
-    const name = String(payload.name || "").trim();
-    const mobile = String(payload.mobile || "").replace(/[^0-9+]/g, "").trim();
-    const attendance = payload.attendance === "yes" ? "Yes" : "No";
+    const name = String(payload.name || "").trim().toUpperCase().replace(/[^A-Z ]/g, "");
+    const mobile = String(payload.mobile || "").replace(/[^0-9]/g, "").trim();
+    const attendance = payload.attendance === true;
 
-    if (!name || !mobile) {
+    if (!/^[A-Z][A-Z ]*$/.test(name)) {
+      response.message = "Name must contain only capital letters and spaces";
+      return jsonResponse(response);
+    }
+
+    if (!/^[0-9]{10,15}$/.test(mobile) || typeof payload.attendance !== "boolean") {
+      response.message = "Invalid mobile number or attendance value";
       return jsonResponse(response);
     }
 
     const spreadsheet = SpreadsheetApp.openById(SPREADSHEET_ID);
     const sheet = spreadsheet.getSheetByName(SHEET_NAME) || spreadsheet.getSheets()[0];
-    const headers = ["Mobile", "Name", "Attendance", "Updated At"];
+    const headers = ["Mobile", "Name", "Attendance (Boolean)", "Updated At"];
 
     if (sheet.getLastRow() === 0) {
       sheet.appendRow(headers);
     } else {
-      const existingHeaders = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0];
-      if (existingHeaders[0] !== "Mobile") {
+      const existingHeaders = sheet.getRange(1, 1, 1, Math.max(sheet.getLastColumn(), headers.length)).getValues()[0];
+      if (existingHeaders.slice(0, headers.length).join("|") !== headers.join("|")) {
         sheet.insertRowBefore(1);
         sheet.getRange(1, 1, 1, headers.length).setValues([headers]);
       }
@@ -43,7 +49,7 @@ function doPost(event) {
     const matchingRows = [];
 
     for (let index = 1; index < allRows.length; index++) {
-      const rowMobile = String(allRows[index][0] || "").replace(/[^0-9+]/g, "").trim();
+      const rowMobile = String(allRows[index][0] || "").replace(/[^0-9]/g, "").trim();
       if (rowMobile === mobile) matchingRows.push(index + 1);
     }
 
@@ -70,6 +76,10 @@ function doPost(event) {
   }
 
   return jsonResponse(response);
+}
+
+function doGet() {
+  return jsonResponse({ success: true, message: "RSVP endpoint is running" });
 }
 
 function jsonResponse(payload) {
