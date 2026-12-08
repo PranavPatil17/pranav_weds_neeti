@@ -29,7 +29,7 @@ window.WEDDING_CONFIG = {
   dayTwoLabel: "Day Two",
   dayTwoDate: "Saturday 20th February 2027",
   rsvpTitle: "Will we see you there?",
-  rsvpPrompt: "Kindly respond by your RSVP date.",
+  rsvpPrompt: "Kindly respond by 15th February 2027",
   familyOneLabel: "Neeti",
   familyTwoLabel: "Pranav",
   familyOneDetail: "Daughter of Vivek and Kirti Bhavsar",
