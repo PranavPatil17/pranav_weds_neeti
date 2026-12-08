@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1519ca32-82fd-4565-a59b-83ecb749df18" name="Changes" comment="First comment">
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/_next/static/chunks/1wg9bhfmi600a.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/_next/static/media/01e4147cff8141ee-s.p.3huc2loe0ie8a.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/_next/static/media/1bffadaabf893a1e-s.3-6t-g6q0vh0a.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/_next/static/media/1f9e983605289f29-s.3aak_kra40y8r.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/_next/static/media/2bbe8d2671613f1f-s.0k62hbripvv8p.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/_next/static/media/2c55a0e60120577a-s.0-dom-5bn10r2.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/_next/static/media/5476f68d60460930-s.2uwcyprjm3xu3.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/_next/static/media/9c72aa0f40e4eef8-s.1y4-pdgsjb-pw.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/_next/static/media/9cc5c0547f229dea-s.00y8kskkn0hyx.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/_next/static/media/ad66f9afd8947f86-s.3lvt2whj97whp.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/_next/static/media/b0947914c9718a1e-s.1xjn85gt7t6qs.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/_next/static/media/d0b60be57f16ee32-s.1xtu7gopqv2u0.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/background/hero-centered.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/background/hero-desktop-botanical.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/background/hero-desktop.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/images/ganesha-emblem.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/images/moments/moment-1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/images/moments/moment-2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/images/moments/moment-3.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/images/moments/moment-4.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/images/moments/moment-5.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/images/moments/moment-6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/images/moments/moment-7.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/images/moments/moment-8.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/music/wedding-music.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/script.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/pranav_weds_neeti.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/404.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/404/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Goldie_Sohel_-_Aaj_Sajeya_(mp3.pm).mp3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/__next.__PAGE__.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/__next._full.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/__next._tree.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/W5i1k1O_lfSAAr_vxy1Iu/_buildManifest.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/W5i1k1O_lfSAAr_vxy1Iu/_clientMiddlewareManifest.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/W5i1k1O_lfSAAr_vxy1Iu/_ssgManifest.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/chunks/078mmdv4_edqv.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/chunks/0cz1d0mv5g_q7.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/chunks/1hy5yctikhlg9.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/chunks/1wg9bhfmi600a.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/chunks/277swbd-e8e1k.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/chunks/32gnwjb_d4dyi.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/chunks/3x2jj8myhu-yc.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/chunks/turbopack-1wpkvmlut3wd1.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/media/01e4147cff8141ee-s.p.3huc2loe0ie8a.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/media/1bffadaabf893a1e-s.3-6t-g6q0vh0a.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/media/1f9e983605289f29-s.3aak_kra40y8r.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/media/2bbe8d2671613f1f-s.0k62hbripvv8p.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/media/2c55a0e60120577a-s.0-dom-5bn10r2.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/media/5476f68d60460930-s.2uwcyprjm3xu3.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/media/9c72aa0f40e4eef8-s.1y4-pdgsjb-pw.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/media/9cc5c0547f229dea-s.00y8kskkn0hyx.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/media/ad66f9afd8947f86-s.3lvt2whj97whp.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/media/b0947914c9718a1e-s.1xjn85gt7t6qs.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_next/static/media/d0b60be57f16ee32-s.1xtu7gopqv2u0.woff2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_not-found/__next._full.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_not-found/__next._not-found.__PAGE__.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_not-found/__next._tree.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_not-found/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_not-found/index.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/apple-icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ganesha-emblem-transparent.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/hero.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/icon-dark-32x32.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/icon-light-32x32.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/icon.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-wedding-hero-background.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-wedding-hero-botanical.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-wedding-hero-centered.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-wedding-hero-desktop-botanical.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-wedding-hero-desktop.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/invite/__next._full.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/invite/__next._tree.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/invite/__next.invite.__PAGE__.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/invite/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/invite/index.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/moment-1.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/moment-2.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/moment-3.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/moment-4.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/moment-5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/moment-6.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/moment-7.JPG" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/placeholder-logo.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/placeholder-logo.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/placeholder-user.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/placeholder.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/placeholder.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/second/moment-2.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/second/moment-4.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/second/moment-7.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/us_wedding/moment-1.jpeg" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/Users/pranavpatil/IdeaProjects/pranav_weds_neeti" value="3NBexFJi35YgOQpaHVQ6vEMyqJ3" />
+    </persistenceIdMap>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;PranavPatil17&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/PranavPatil17/pranav_weds_neeti.git&quot;,
+    &quot;accountId&quot;: &quot;e8ed83a0-3cae-4d84-b84f-6bbbab3bdb0c&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="3NBdwEBk3UmqG4x4oAT9xvf7fID" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/pranavpatil/IdeaProjects/pranav_weds_neeti/assets/images/moments&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/assets/images/moments" />
+    </key>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1519ca32-82fd-4565-a59b-83ecb749df18" name="Changes" comment="" />
+      <created>1796724631741</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796724631741</updated>
+    </task>
+    <task id="LOCAL-00001" summary="First comment">
+      <option name="closed" value="true" />
+      <created>1796724805292</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796724805293</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="First comment" />
+    <option name="LAST_COMMIT_MESSAGE" value="First comment" />
+  </component>
+</project>

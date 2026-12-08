@@ -1,0 +1,52 @@
+window.WEDDING_CONFIG = {
+  pageTitle: "Neeti & Pranav · Wedding",
+  invitationLine: "Together with our families",
+  invitationSubline: "we cordially invite you to our wedding",
+  personOne: "Neeti",
+  personTwo: "Pranav",
+  dateLabel: "19th – 20th February",
+  locationLabel: "Ekatra Garden and Resort, Indore",
+  locationUrl: "https://maps.app.goo.gl/54KnjCUQ99yh41Yi9",
+  countdownDate: "2027-02-19T09:00:00+05:30",
+  musicFile: "assets/music/wedding-music.mp3",
+  momentsEyebrow: "The Moments",
+  momentsTitle: "A love, in frames",
+  momentsSubtitle: "Little glimpses of us",
+  momentImages: [
+    "assets/images/moments/moment-1.jpg",
+    "assets/images/moments/moment-2.jpg",
+    "assets/images/moments/moment-3.jpg",
+    "assets/images/moments/moment-4.jpg",
+    "assets/images/moments/moment-5.jpg",
+    "assets/images/moments/moment-6.jpg",
+    "assets/images/moments/moment-7.jpg",
+    "assets/images/moments/moment-8.jpg"
+  ],
+  scheduleEyebrow: "Wedding Schedule",
+  scheduleTitle: "How it unfolds",
+  dayOneLabel: "Day One",
+  dayOneDate: "Friday 19th February 2027",
+  dayTwoLabel: "Day Two",
+  dayTwoDate: "Saturday 20th February 2027",
+  rsvpTitle: "Will we see you there?",
+  rsvpPrompt: "Kindly respond by your RSVP date.",
+  familyOneLabel: "Neeti",
+  familyTwoLabel: "Pranav",
+  familyOneDetail: "Daughter of Vivek and Kirti Bhavsar",
+  familyTwoDetail: "Son of Nagaraj and Sunanda Patil",
+  footerText: "19th – 20th February · Ekatra Garden and Resort, Indore",
+  rsvpLabel: "RSVP",
+  rsvpSubmitLabel: "Submit RSVP",
+  rsvpEndpoint: "",
+  scheduleEvents: {
+    dayOne: [
+      { time: "1:00 PM", title: "Engagement", description: "Ring Ceremony", side: "left", accent: "#d7799a" },
+      { time: "5:00 PM", title: "Haldi", description: "Fun games, music, and phoolo ki haldi", side: "right", accent: "#f4b52f" },
+      { time: "9:00 PM", title: "Sangeet", description: "Music, dance, and DJ night", side: "left", accent: "#5798d2" }
+    ],
+    dayTwo: [
+      { time: "1:00 PM", title: "Wedding Ceremony", description: "Mangalashtak, Saat phere, Varmala", side: "right", accent: "#d85d4f" },
+      { time: "9:00 PM", title: "Reception", description: "Gala Dinner", side: "left", accent: "#62a27b" }
+    ]
+  }
+};
