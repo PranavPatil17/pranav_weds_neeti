@@ -7,7 +7,7 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <title>Wedding Invitation</title>
+  <title>Pranav chi Neeti pakki!</title>
   <link rel="stylesheet" href="./assets/styles.css">
   <script src="config.js" defer></script>
   <script src="script.js" defer></script>
@@ -16,20 +16,33 @@
     @keyframes diyaPulse { 0%,100% { box-shadow:0 0 24px rgba(244,181,47,.22),0 10px 35px rgba(216,93,79,.13) } 50% { box-shadow:0 0 32px rgba(244,181,47,.48),0 10px 35px rgba(216,93,79,.24) } }
     #music-control.is-playing { animation:diyaPulse 1.8s ease-in-out infinite }
     #music-bars .equalizer-bar { height:100%; width:3px; transform-origin:bottom; border-radius:9999px; background:#fff }
-    .moment-card { position:relative; overflow:hidden; background:#efe5d2 }
-    .moment-card img { width:100%; height:100%; object-fit:cover }
-    .moments-grid { grid-auto-rows:auto; gap:0 }
+    .moment-card { position:relative; overflow:hidden; border:1px solid rgba(169,105,73,.20); border-radius:2rem; background:#efe5d2; padding:4px }
+    .moment-card img { width:100%; height:100%; border-radius:1.7rem; object-fit:cover }
+    .moments-grid { grid-auto-rows:auto }
     .moment-column { display:contents }
     @media (min-width:1024px) {
-      .moments-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 }
-      .moment-column { display:flex; flex-direction:column; min-width:0; gap:0 }
-      .moments-grid .moment-card { border-radius:0 }
-      .moment-column:nth-child(1) .moment-card,
-      .moment-column:nth-child(3) .moment-card { height:420px }
-      .moment-column:nth-child(2) .moment-card { height:280px }
+      .moments-grid { grid-template-columns:minmax(0,29fr) minmax(0,42fr) minmax(0,29fr); gap:1rem }
+      .moment-column { display:flex; flex-direction:column; min-width:0; gap:1rem }
+      .moment-column:first-child,
+      .moment-column:last-child { align-self:center }
+      #moment-1 { height:430px }
+      #moment-2 { height:390px }
+      #moment-3 { height:355px }
+      #moment-4 { height:410px }
+      #moment-5 { height:460px }
+      #moment-6 { height:410px }
+      #moment-7 { height:460px }
+      #moment-1,
+      #moment-2,
+      #moment-3,
+      #moment-4,
+      #moment-5,
+      #moment-6,
+      #moment-7 { width:100%; border-radius:1.7rem; object-fit:cover }
     }
     @media (max-width:1023px) {
-      .moments-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+      .moments-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem }
+      .moment-column { display:contents }
       .moment-card { height:300px }
     }
   </style>
@@ -73,17 +86,17 @@
       <p id="moments-subtitle" class="mx-auto mt-5 max-w-md text-center text-sm leading-relaxed text-cream/60 sm:mx-0 sm:text-left"></p>
       <div class="moments-grid mt-10 grid grid-cols-2 gap-2.5 sm:mt-14 sm:gap-4">
         <div class="moment-column flex flex-col gap-2.5 sm:gap-4">
-          <div class="moment-card h-[320px] sm:h-[400px] lg:h-[420px]"><img id="moment-1" src="assets/images/moments/moment-1.jpg" alt="Moment 1" loading="lazy" style="object-position:50% 38%"></div>
-          <div class="moment-card h-[320px] sm:h-[400px] lg:h-[420px]"><img id="moment-2" src="assets/images/moments/moment-2.jpg" alt="Moment 2" loading="lazy" style="object-position:50% 42%"></div>
+          <div class="moment-card"><img id="moment-1" src="assets/images/moments/moment-1.jpg" alt="Moment 1" loading="lazy" style="object-position:50% 45%"></div>
+          <div class="moment-card"><img id="moment-2" src="assets/images/moments/moment-2.jpg" alt="Moment 2" loading="lazy" style="object-position:50% 48%"></div>
         </div>
         <div class="moment-column flex flex-col gap-2.5 sm:gap-4">
-          <div class="moment-card h-[320px] sm:h-[400px] lg:h-[260px]"><img id="moment-3" src="assets/images/moments/moment-3.jpg" alt="Moment 3" loading="lazy" style="object-position:50% 35%"></div>
-          <div class="moment-card h-[320px] sm:h-[400px] lg:h-[260px]"><img id="moment-4" src="assets/images/moments/moment-4.jpg" alt="Moment 4" loading="lazy" style="object-position:50% 35%"></div>
-          <div class="moment-card h-[320px] sm:h-[400px] lg:h-[260px]"><img id="moment-5" src="assets/images/moments/moment-5.jpg" alt="Moment 5" loading="lazy" style="object-position:50% 32%"></div>
+          <div class="moment-card"><img id="moment-3" src="assets/images/moments/moment-3.jpg" alt="Moment 3" loading="lazy" style="object-position:50% 42%"></div>
+          <div class="moment-card"><img id="moment-4" src="assets/images/moments/moment-4.jpg" alt="Moment 4" loading="lazy" style="object-position:50% 42%"></div>
+          <div class="moment-card"><img id="moment-5" src="assets/images/moments/moment-7.jpg" alt="Moment 5" loading="lazy" style="object-position:50% 68%"></div>
         </div>
         <div class="moment-column flex flex-col gap-2.5 sm:gap-4">
-          <div class="moment-card h-[320px] sm:h-[400px] lg:h-[420px]"><img id="moment-6" src="assets/images/moments/moment-6.jpg" alt="Moment 6" loading="lazy" style="object-position:50% 38%"></div>
-          <div class="moment-card h-[320px] sm:h-[400px] lg:h-[420px]"><img id="moment-7" src="assets/images/moments/moment-7.jpg" alt="Moment 7" loading="lazy" style="object-position:50% 58%"></div>
+          <div class="moment-card"><img id="moment-6" src="assets/images/moments/moment-6.jpg" alt="Moment 6" loading="lazy" style="object-position:50% 44%"></div>
+          <div class="moment-card"><img id="moment-7" src="assets/images/moments/moment-5.jpg" alt="Moment 7" loading="lazy" style="object-position:50% 50%"></div>
         </div>
       </div>
     </div>
@@ -95,7 +108,7 @@
         <p id="schedule-eyebrow" class="text-champagne/80 text-xs font-medium uppercase tracking-[0.35em]"></p>
         <h2 id="schedule-title" class="font-serif mt-4 text-balance text-4xl font-light leading-[1.05] text-champagne sm:text-5xl md:text-6xl"></h2>
         <div class="mt-5 flex w-36 items-center gap-3 text-champagne/70 mx-auto"><span class="h-px flex-1 bg-gradient-to-r from-transparent to-champagne/70"></span><span class="font-serif text-lg">❦</span><span class="h-px flex-1 bg-gradient-to-l from-transparent to-champagne/70"></span></div>
-        <a id="calendar-wedding" href="#" target="_blank" rel="noopener noreferrer" class="diya-glow mt-6 inline-flex items-center rounded-full bg-champagne px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.12em] text-white">Add both days to calendar</a>
+        <a id="calendar-wedding" href="#" target="_blank" rel="noopener noreferrer" class="diya-glow mt-10 mb-2 inline-flex items-center rounded-full bg-champagne px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white">Add to calendar</a>
       </div>
       <div class="mt-14 space-y-16">
         <div>
@@ -104,16 +117,16 @@
             <div class="absolute bottom-0 left-[7px] top-2 w-px bg-gradient-to-b from-champagne/60 via-cream/15 to-transparent sm:left-1/2"></div>
             <ol class="space-y-8">
               <li class="relative pl-8 sm:grid sm:grid-cols-2 sm:gap-10 sm:pl-0"><span class="absolute left-0 top-2 size-3.5 rounded-full border border-champagne bg-[#f7f0e2] sm:left-1/2 sm:-translate-x-1/2"></span><div class="sm:col-start-1 sm:text-right"><article class="glass rounded-2xl p-5"><p class="text-xs font-medium uppercase tracking-[0.2em]" id="day-one-1-time">1:00 PM</p><h3 id="day-one-1-title" class="font-serif mt-2 text-2xl font-light">Engagement</h3><p id="day-one-1-description" class="mt-2 text-sm text-cream/60">Ring Ceremony</p></article></div></li>
-              <li class="relative pl-8 sm:grid sm:grid-cols-2 sm:gap-10 sm:pl-0"><span class="absolute left-0 top-2 size-3.5 rounded-full border border-champagne bg-[#f7f0e2] sm:left-1/2 sm:-translate-x-1/2"></span><div class="sm:col-start-2"><article class="glass rounded-2xl p-5"><p class="text-xs font-medium uppercase tracking-[0.2em]" id="day-one-2-time">5:00 PM</p><h3 id="day-one-2-title" class="font-serif mt-2 text-2xl font-light">Haldi</h3><p id="day-one-2-description" class="mt-2 text-sm text-cream/60">Fun games, music, and phoolo ki haldi</p></article></div></li>
-              <li class="relative pl-8 sm:grid sm:grid-cols-2 sm:gap-10 sm:pl-0"><span class="absolute left-0 top-2 size-3.5 rounded-full border border-champagne bg-[#f7f0e2] sm:left-1/2 sm:-translate-x-1/2"></span><div class="sm:col-start-1 sm:text-right"><article class="glass rounded-2xl p-5"><p class="text-xs font-medium uppercase tracking-[0.2em]" id="day-one-3-time">9:00 PM</p><h3 id="day-one-3-title" class="font-serif mt-2 text-2xl font-light">Sangeet</h3><p id="day-one-3-description" class="mt-2 text-sm text-cream/60">Music, dance, and DJ night</p></article></div></li>
+              <li class="relative pl-8 sm:grid sm:grid-cols-2 sm:gap-10 sm:pl-0"><span class="absolute left-0 top-2 size-3.5 rounded-full border border-champagne bg-[#f7f0e2] sm:left-1/2 sm:-translate-x-1/2"></span><div class="sm:col-start-2"><article class="glass rounded-2xl p-5"><p class="text-xs font-medium uppercase tracking-[0.2em]" id="day-one-2-time">5:00 PM</p><h3 id="day-one-2-title" class="font-serif mt-2 text-2xl font-light">Phoolon Wali Holi</h3><p id="day-one-2-description" class="mt-2 text-sm text-cream/60">Fun Games, Music, and Haldi</p></article></div></li>
+              <li class="relative pl-8 sm:grid sm:grid-cols-2 sm:gap-10 sm:pl-0"><span class="absolute left-0 top-2 size-3.5 rounded-full border border-champagne bg-[#f7f0e2] sm:left-1/2 sm:-translate-x-1/2"></span><div class="sm:col-start-1 sm:text-right"><article class="glass rounded-2xl p-5"><p class="text-xs font-medium uppercase tracking-[0.2em]" id="day-one-3-time">9:00 PM</p><h3 id="day-one-3-title" class="font-serif mt-2 text-2xl font-light">Bollywood Night</h3><p id="day-one-3-description" class="mt-2 text-sm text-cream/60">Sangeet, Dance, and DJ night</p></article></div></li>
             </ol>
           </div>
         </div>
         <div>
           <div class="text-center"><span id="day-two-label" class="text-xs font-medium uppercase tracking-[0.3em] text-champagne"></span><h3 id="day-two-date" class="font-serif mt-2 text-2xl font-light text-cream sm:text-3xl"></h3></div>
           <div class="relative mt-10"><div class="absolute bottom-0 left-[7px] top-2 w-px bg-gradient-to-b from-champagne/60 via-cream/15 to-transparent sm:left-1/2"></div><ol class="space-y-8">
-            <li class="relative pl-8 sm:grid sm:grid-cols-2 sm:gap-10 sm:pl-0"><span class="absolute left-0 top-2 size-3.5 rounded-full border border-champagne bg-[#f7f0e2] sm:left-1/2 sm:-translate-x-1/2"></span><div class="sm:col-start-2"><article class="glass rounded-2xl p-5"><p class="text-xs font-medium uppercase tracking-[0.2em]" id="day-two-1-time">1:00 PM</p><h3 id="day-two-1-title" class="font-serif mt-2 text-2xl font-light">Wedding Ceremony</h3><p id="day-two-1-description" class="mt-2 text-sm text-cream/60">Mangalashtak, Saat phere, Varmala</p></article></div></li>
-            <li class="relative pl-8 sm:grid sm:grid-cols-2 sm:gap-10 sm:pl-0"><span class="absolute left-0 top-2 size-3.5 rounded-full border border-champagne bg-[#f7f0e2] sm:left-1/2 sm:-translate-x-1/2"></span><div class="sm:col-start-1 sm:text-right"><article class="glass rounded-2xl p-5"><p class="text-xs font-medium uppercase tracking-[0.2em]" id="day-two-2-time">9:00 PM</p><h3 id="day-two-2-title" class="font-serif mt-2 text-2xl font-light">Reception</h3><p id="day-two-2-description" class="mt-2 text-sm text-cream/60">Gala Dinner</p></article></div></li>
+            <li class="relative pl-8 sm:grid sm:grid-cols-2 sm:gap-10 sm:pl-0"><span class="absolute left-0 top-2 size-3.5 rounded-full border border-champagne bg-[#f7f0e2] sm:left-1/2 sm:-translate-x-1/2"></span><div class="sm:col-start-2"><article class="glass rounded-2xl p-5"><p class="text-xs font-medium uppercase tracking-[0.2em]" id="day-two-1-time">1:00 PM</p><h3 id="day-two-1-title" class="font-serif mt-2 text-2xl font-light">Shubh Mangal Savdhan</h3><p id="day-two-1-description" class="mt-2 text-sm text-cream/60">Mangalashtak, Saptpadi, and Varmala</p></article></div></li>
+            <li class="relative pl-8 sm:grid sm:grid-cols-2 sm:gap-10 sm:pl-0"><span class="absolute left-0 top-2 size-3.5 rounded-full border border-champagne bg-[#f7f0e2] sm:left-1/2 sm:-translate-x-1/2"></span><div class="sm:col-start-1 sm:text-right"><article class="glass rounded-2xl p-5"><p class="text-xs font-medium uppercase tracking-[0.2em]" id="day-two-2-time">9:00 PM</p><h3 id="day-two-2-title" class="font-serif mt-2 text-2xl font-light">The Afterglow</h3><p id="day-two-2-description" class="mt-2 text-sm text-cream/60">Reception and Gala Dinner</p></article></div></li>
           </ol></div>
         </div>
       </div>
@@ -131,7 +144,7 @@
       <form id="rsvp-form" class="invitation-card glass mt-12 space-y-6 rounded-3xl p-6 sm:p-9">
         <div><label for="name" class="mb-2 block text-xs font-medium uppercase tracking-[0.2em] text-cream/60">Full name</label><input id="name" name="name" type="text" required pattern="[A-Z][A-Z ]*" maxlength="80" placeholder="YOUR NAME" class="w-full rounded-xl border border-cream/15 bg-cream/5 px-4 py-3 text-sm text-cream placeholder:text-cream/35 outline-none"></div>
         <div><label for="mobile" class="mb-2 block text-xs font-medium uppercase tracking-[0.2em] text-cream/60">Mobile number</label><input id="mobile" name="mobile" type="tel" required inputmode="numeric" pattern="[0-9]{10,15}" maxlength="15" placeholder="Your mobile number" class="w-full rounded-xl border border-cream/15 bg-cream/5 px-4 py-3 text-sm text-cream placeholder:text-cream/35 outline-none"></div>
-        <fieldset><legend class="mb-2 block text-xs font-medium uppercase tracking-[0.2em] text-cream/60">Will you attend?</legend><div class="grid grid-cols-2 gap-3"><label class="flex cursor-pointer items-center gap-3 rounded-xl border border-champagne/60 bg-champagne/10 px-4 py-3 text-sm text-cream"><input type="radio" class="sr-only" name="attendance" value="true" checked>Yes</label><label class="flex cursor-pointer items-center gap-3 rounded-xl border border-cream/15 bg-cream/5 px-4 py-3 text-sm text-cream/70"><input type="radio" class="sr-only" name="attendance" value="false">No</label></div></fieldset>
+        <div><label for="guestCount" class="mb-2 block text-xs font-medium uppercase tracking-[0.2em] text-cream/60">Number of guests</label><input id="guestCount" name="guestCount" type="number" required min="1" step="1" value="1" inputmode="numeric" class="w-full rounded-xl border border-cream/15 bg-cream/5 px-4 py-3 text-sm text-cream outline-none"></div>
         <p id="rsvp-status" class="hidden text-center text-sm" role="status" aria-live="polite"></p>
         <button id="rsvp-submit" type="submit" class="diya-glow w-full rounded-xl bg-champagne py-3.5 text-sm font-semibold text-white"></button>
       </form>
@@ -146,12 +159,12 @@
     <span class="font-serif pt-1 text-4xl font-light text-champagne/90">&amp;</span>
     <div><p id="family-two-label" class="font-serif text-4xl font-light text-champagne"></p><p id="family-two-detail" class="mt-2 text-xs leading-relaxed text-cream/70"></p></div>
   </div>
-  <p id="footer-text" class="mt-4 text-xs uppercase tracking-[0.3em] text-cream/50"></p>
+  <a id="footer-text" href="#" target="_blank" rel="noopener noreferrer" class="mt-4 inline-block text-xs uppercase tracking-[0.3em] text-cream/50 transition-colors hover:text-champagne"></a>
   <p class="mt-8 text-[11px] text-cream/40">Made with love, for the ones we love.</p>
 </footer>
 
 <div class="fixed bottom-5 right-5 z-50 flex items-center gap-1">
-  <audio id="wedding-music" loop autoplay muted preload="metadata"></audio>
+  <audio id="wedding-music" loop autoplay preload="auto"></audio>
   <button id="music-control" class="diya-glow flex size-14 items-center justify-center gap-1.5 rounded-full bg-champagne text-white shadow-lg shadow-black/20" type="button" aria-pressed="false" aria-label="Play wedding song">
     <span id="music-icon" class="flex size-5 items-center justify-center"><svg class="size-4 translate-x-[1px]" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
     <span id="music-bars" class="flex h-4 items-end gap-[2px]" aria-hidden="true"><span class="equalizer-bar" style="transform:scaleY(.3)"></span><span class="equalizer-bar" style="transform:scaleY(.3)"></span><span class="equalizer-bar" style="transform:scaleY(.3)"></span><span class="equalizer-bar" style="transform:scaleY(.3)"></span></span>

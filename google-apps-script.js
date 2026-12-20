@@ -19,30 +19,41 @@ function doPost(event) {
     const payload = JSON.parse(event.postData.contents);
     const name = String(payload.name || "").trim().toUpperCase().replace(/[^A-Z ]/g, "");
     const mobile = String(payload.mobile || "").replace(/[^0-9]/g, "").trim();
-    const attendance = payload.attendance === true;
+    const guestCount = Number(payload.guestCount);
 
     if (!/^[A-Z][A-Z ]*$/.test(name)) {
       response.message = "Name must contain only capital letters and spaces";
       return jsonResponse(response);
     }
 
-    if (!/^[0-9]{10,15}$/.test(mobile) || typeof payload.attendance !== "boolean") {
-      response.message = "Invalid mobile number or attendance value";
+    if (!/^[0-9]{10,15}$/.test(mobile) ||
+        !Number.isSafeInteger(guestCount) || guestCount < 1) {
+      response.message = "Invalid mobile number or guest count";
       return jsonResponse(response);
     }
 
     const spreadsheet = SpreadsheetApp.openById(SPREADSHEET_ID);
     const sheet = spreadsheet.getSheetByName(SHEET_NAME) || spreadsheet.getSheets()[0];
-    const headers = ["Mobile", "Name", "Attendance (Boolean)", "Updated At"];
+    const headers = ["Mobile", "Name", "Number of Guests", "Updated At"];
 
     if (sheet.getLastRow() === 0) {
       sheet.appendRow(headers);
     } else {
-      const existingHeaders = sheet.getRange(1, 1, 1, Math.max(sheet.getLastColumn(), headers.length)).getValues()[0];
-      if (existingHeaders.slice(0, headers.length).join("|") !== headers.join("|")) {
+      const lastColumn = sheet.getLastColumn();
+      const existingHeaders = sheet.getRange(1, 1, 1, lastColumn).getValues()[0];
+      if (existingHeaders[0] === "Mobile") {
+        if (existingHeaders[2] === "Attendance (Boolean)") {
+          sheet.deleteColumn(3);
+        }
+
+        const updatedHeaders = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0];
+        if (updatedHeaders[2] === "Updated At") {
+          sheet.insertColumnBefore(3);
+        }
+      } else if (existingHeaders[0] !== "Mobile") {
         sheet.insertRowBefore(1);
-        sheet.getRange(1, 1, 1, headers.length).setValues([headers]);
       }
+      sheet.getRange(1, 1, 1, headers.length).setValues([headers]);
     }
 
     const allRows = sheet.getDataRange().getValues();
@@ -54,17 +65,18 @@ function doPost(event) {
     }
 
     const timestamp = new Date();
-    const row = [mobile, name, attendance, timestamp];
+    const row = [mobile, name, guestCount, timestamp];
 
     if (matchingRows.length > 0) {
       matchingRows.sort((a, b) => b - a);
-      const latestRow = matchingRows[0];
+      let latestRow = matchingRows[0];
 
       for (const duplicateRow of matchingRows.slice(1)) {
         sheet.deleteRow(duplicateRow);
+        latestRow--;
       }
 
-      sheet.getRange(latestRow, 1, 1, 4).setValues([row]);
+      sheet.getRange(latestRow, 1, 1, headers.length).setValues([row]);
     } else {
       sheet.appendRow(row);
     }

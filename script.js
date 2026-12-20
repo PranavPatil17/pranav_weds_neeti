@@ -65,6 +65,8 @@ setText("family-two-label", config.familyTwoLabel);
 setText("family-one-detail", config.familyOneDetail);
 setText("family-two-detail", config.familyTwoDetail);
 setText("footer-text", config.footerText);
+const footerAddressLink = document.getElementById("footer-text");
+if (footerAddressLink) footerAddressLink.href = config.locationUrl;
 document.title = config.pageTitle;
 
 const couple = document.getElementById("couple-name");
@@ -101,9 +103,10 @@ const musicIcon = document.getElementById("music-icon");
 const musicBars = document.getElementById("music-bars");
 music.src = config.musicFile;
 music.volume = 0.55;
-music.muted = true;
+music.muted = false;
+music.loop = true;
 
-const unlockMusic = () => {
+const startMusic = () => {
   music.muted = false;
   music.volume = 0.55;
   if (music.paused) {
@@ -111,8 +114,8 @@ const unlockMusic = () => {
   }
 };
 
-window.addEventListener("pointerdown", unlockMusic, { once: true });
-window.addEventListener("keydown", unlockMusic, { once: true });
+window.addEventListener("pointerdown", startMusic, { once: true });
+window.addEventListener("keydown", startMusic, { once: true });
 
 const setMusicState = (playing) => {
   musicControl.setAttribute("aria-pressed", String(playing));
@@ -144,7 +147,17 @@ musicControl.addEventListener("click", async () => {
   }
 });
 
-music.play().catch(() => setMusicState(false));
+const startOnLoad = () => {
+  music.muted = false;
+  music.volume = 0.55;
+  music.play().catch(() => setMusicState(false));
+};
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", startOnLoad, { once: true });
+} else {
+  startOnLoad();
+}
 
 const rsvpForm = document.getElementById("rsvp-form");
 if (rsvpForm) {
@@ -168,7 +181,7 @@ if (rsvpForm) {
     const payload = {
       name: String(formData.get("name") || "").trim().toUpperCase().replace(/[^A-Z ]/g, ""),
       mobile: String(formData.get("mobile") || "").replace(/[^0-9]/g, ""),
-      attendance: formData.get("attendance") === "true"
+      guestCount: Number(formData.get("guestCount"))
     };
 
     status.className = "text-center text-sm text-cream/70";
@@ -182,6 +195,12 @@ if (rsvpForm) {
     if (!/^[0-9]{10,15}$/.test(payload.mobile)) {
       status.textContent = "Mobile number must contain 10 to 15 digits only.";
       mobileInput.focus();
+      return;
+    }
+
+    if (!Number.isSafeInteger(payload.guestCount) || payload.guestCount < 1) {
+      status.textContent = "Enter a whole number of guests, at least 1.";
+      document.getElementById("guestCount").focus();
       return;
     }
 

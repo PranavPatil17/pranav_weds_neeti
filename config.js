@@ -1,5 +1,5 @@
 window.WEDDING_CONFIG = {
-  pageTitle: "Neeti & Pranav · Wedding",
+  pageTitle: "Pranav chi Neeti pakki!",
   invitationLine: "Together with our families",
   invitationSubline: "we cordially invite you to our wedding",
   personOne: "Neeti",
@@ -19,9 +19,9 @@ window.WEDDING_CONFIG = {
     "assets/images/moments/moment-2.jpg",
     "assets/images/moments/moment-3.jpg",
     "assets/images/moments/moment-4.jpg",
-    "assets/images/moments/moment-5.jpg",
+    "assets/images/moments/moment-7.jpg",
     "assets/images/moments/moment-6.jpg",
-    "assets/images/moments/moment-7.jpg"
+    "assets/images/moments/moment-5.jpg"
   ],
   scheduleEyebrow: "Wedding Schedule",
   scheduleTitle: "How it unfolds",
@@ -42,12 +42,12 @@ window.WEDDING_CONFIG = {
   scheduleEvents: {
     dayOne: [
       { time: "1:00 PM", title: "Engagement", description: "Ring Ceremony", side: "left", accent: "#d7799a", start: "2027-02-19T13:00:00+05:30", durationMinutes: 120 },
-      { time: "5:00 PM", title: "Haldi", description: "Fun games, music, and phoolo ki haldi", side: "right", accent: "#f4b52f", start: "2027-02-19T17:00:00+05:30", durationMinutes: 120 },
-      { time: "9:00 PM", title: "Sangeet", description: "Music, dance, and DJ night", side: "left", accent: "#5798d2", start: "2027-02-19T21:00:00+05:30", durationMinutes: 180 }
+      { time: "5:00 PM", title: "Phoolon Wali Holi", description: "Fun Games, Music, and Haldi", side: "right", accent: "#f4b52f", start: "2027-02-19T17:00:00+05:30", durationMinutes: 120 },
+      { time: "9:00 PM", title: "Bollywood Night", description: "Sangeet, Dance, and DJ night", side: "left", accent: "#5798d2", start: "2027-02-19T21:00:00+05:30", durationMinutes: 180 }
     ],
     dayTwo: [
-      { time: "1:00 PM", title: "Wedding Ceremony", description: "Mangalashtak, Saat phere, Varmala", side: "right", accent: "#d85d4f", start: "2027-02-20T13:00:00+05:30", durationMinutes: 180 },
-      { time: "9:00 PM", title: "Reception", description: "Gala Dinner", side: "left", accent: "#62a27b", start: "2027-02-20T21:00:00+05:30", durationMinutes: 180 }
+      { time: "1:00 PM", title: "Shubh Mangal Savdhan", description: "Mangalashtak, Saptpadi, and Varmala", side: "right", accent: "#d85d4f", start: "2027-02-20T13:00:00+05:30", durationMinutes: 180 },
+      { time: "9:00 PM", title: "The Afterglow", description: "Reception and Gala Dinner", side: "left", accent: "#62a27b", start: "2027-02-20T21:00:00+05:30", durationMinutes: 180 }
     ]
   }
 };
