@@ -16,6 +16,22 @@
     @keyframes diyaPulse { 0%,100% { box-shadow:0 0 24px rgba(244,181,47,.22),0 10px 35px rgba(216,93,79,.13) } 50% { box-shadow:0 0 32px rgba(244,181,47,.48),0 10px 35px rgba(216,93,79,.24) } }
     #music-control.is-playing { animation:diyaPulse 1.8s ease-in-out infinite }
     #music-bars .equalizer-bar { height:100%; width:3px; transform-origin:bottom; border-radius:9999px; background:#fff }
+    .moment-card { position:relative; overflow:hidden; background:#efe5d2 }
+    .moment-card img { width:100%; height:100%; object-fit:cover }
+    .moments-grid { grid-auto-rows:auto; gap:0 }
+    .moment-column { display:contents }
+    @media (min-width:1024px) {
+      .moments-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 }
+      .moment-column { display:flex; flex-direction:column; min-width:0; gap:0 }
+      .moments-grid .moment-card { border-radius:0 }
+      .moment-column:nth-child(1) .moment-card,
+      .moment-column:nth-child(3) .moment-card { height:420px }
+      .moment-column:nth-child(2) .moment-card { height:280px }
+    }
+    @media (max-width:1023px) {
+      .moments-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+      .moment-card { height:300px }
+    }
   </style>
 </head>
 <body class="antialiased">
@@ -55,15 +71,20 @@
         <div class="mt-5 flex w-36 items-center gap-3 text-champagne/70 mx-auto sm:mx-0"><span class="h-px flex-1 bg-gradient-to-r from-transparent to-champagne/70"></span><span class="font-serif text-lg">❦</span><span class="h-px flex-1 bg-gradient-to-l from-transparent to-champagne/70"></span></div>
       </div>
       <p id="moments-subtitle" class="mx-auto mt-5 max-w-md text-center text-sm leading-relaxed text-cream/60 sm:mx-0 sm:text-left"></p>
-      <div class="mt-10 grid auto-rows-[210px] grid-cols-2 gap-2.5 sm:mt-14 sm:auto-rows-[260px] sm:gap-4 lg:grid-cols-3">
-        <div class="group relative overflow-hidden rounded-[2rem] border border-[#a96949]/20 bg-[#efe5d2] p-1 row-span-2"><img id="moment-1" src="assets/images/moments/moment-1.jpg" alt="Moment 1 placeholder" loading="lazy" class="h-full w-full rounded-[1.7rem] object-cover"></div>
-        <div class="group relative overflow-hidden rounded-[2rem] border border-[#a96949]/20 bg-[#efe5d2] p-1"><img id="moment-2" src="assets/images/moments/moment-2.jpg" alt="Moment 2 placeholder" loading="lazy" class="h-full w-full rounded-[1.7rem] object-cover"></div>
-        <div class="group relative overflow-hidden rounded-[2rem] border border-[#a96949]/20 bg-[#efe5d2] p-1 row-span-2"><img id="moment-3" src="assets/images/moments/moment-3.jpg" alt="Moment 3 placeholder" loading="lazy" class="h-full w-full rounded-[1.7rem] object-cover"></div>
-        <div class="group relative overflow-hidden rounded-[2rem] border border-[#a96949]/20 bg-[#efe5d2] p-1"><img id="moment-4" src="assets/images/moments/moment-4.jpg" alt="Moment 4 placeholder" loading="lazy" class="h-full w-full rounded-[1.7rem] object-cover"></div>
-        <div class="group relative overflow-hidden rounded-[2rem] border border-[#a96949]/20 bg-[#efe5d2] p-1 row-span-2"><img id="moment-5" src="assets/images/moments/moment-5.jpg" alt="Moment 5 placeholder" loading="lazy" class="h-full w-full rounded-[1.7rem] object-cover"></div>
-        <div class="group relative overflow-hidden rounded-[2rem] border border-[#a96949]/20 bg-[#efe5d2] p-1 row-span-2"><img id="moment-6" src="assets/images/moments/moment-6.jpg" alt="Moment 6 placeholder" loading="lazy" class="h-full w-full rounded-[1.7rem] object-cover"></div>
-        <div class="group relative overflow-hidden rounded-[2rem] border border-[#a96949]/20 bg-[#efe5d2] p-1"><img id="moment-7" src="assets/images/moments/moment-7.jpg" alt="Moment 7 placeholder" loading="lazy" class="h-full w-full rounded-[1.7rem] object-cover"></div>
-        <div class="group relative overflow-hidden rounded-[2rem] border border-[#a96949]/20 bg-[#efe5d2] p-1"><img id="moment-8" src="assets/images/moments/moment-8.jpg" alt="Moment 8 placeholder" loading="lazy" class="h-full w-full rounded-[1.7rem] object-cover"></div>
+      <div class="moments-grid mt-10 grid grid-cols-2 gap-2.5 sm:mt-14 sm:gap-4">
+        <div class="moment-column flex flex-col gap-2.5 sm:gap-4">
+          <div class="moment-card h-[320px] sm:h-[400px] lg:h-[420px]"><img id="moment-1" src="assets/images/moments/moment-1.jpg" alt="Moment 1" loading="lazy" style="object-position:50% 38%"></div>
+          <div class="moment-card h-[320px] sm:h-[400px] lg:h-[420px]"><img id="moment-2" src="assets/images/moments/moment-2.jpg" alt="Moment 2" loading="lazy" style="object-position:50% 42%"></div>
+        </div>
+        <div class="moment-column flex flex-col gap-2.5 sm:gap-4">
+          <div class="moment-card h-[320px] sm:h-[400px] lg:h-[260px]"><img id="moment-3" src="assets/images/moments/moment-3.jpg" alt="Moment 3" loading="lazy" style="object-position:50% 35%"></div>
+          <div class="moment-card h-[320px] sm:h-[400px] lg:h-[260px]"><img id="moment-4" src="assets/images/moments/moment-4.jpg" alt="Moment 4" loading="lazy" style="object-position:50% 35%"></div>
+          <div class="moment-card h-[320px] sm:h-[400px] lg:h-[260px]"><img id="moment-5" src="assets/images/moments/moment-5.jpg" alt="Moment 5" loading="lazy" style="object-position:50% 32%"></div>
+        </div>
+        <div class="moment-column flex flex-col gap-2.5 sm:gap-4">
+          <div class="moment-card h-[320px] sm:h-[400px] lg:h-[420px]"><img id="moment-6" src="assets/images/moments/moment-6.jpg" alt="Moment 6" loading="lazy" style="object-position:50% 38%"></div>
+          <div class="moment-card h-[320px] sm:h-[400px] lg:h-[420px]"><img id="moment-7" src="assets/images/moments/moment-7.jpg" alt="Moment 7" loading="lazy" style="object-position:50% 58%"></div>
+        </div>
       </div>
     </div>
   </section>
@@ -130,7 +151,7 @@
 </footer>
 
 <div class="fixed bottom-5 right-5 z-50 flex items-center gap-1">
-  <audio id="wedding-music" loop preload="metadata"></audio>
+  <audio id="wedding-music" loop autoplay muted preload="metadata"></audio>
   <button id="music-control" class="diya-glow flex size-14 items-center justify-center gap-1.5 rounded-full bg-champagne text-white shadow-lg shadow-black/20" type="button" aria-pressed="false" aria-label="Play wedding song">
     <span id="music-icon" class="flex size-5 items-center justify-center"><svg class="size-4 translate-x-[1px]" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
     <span id="music-bars" class="flex h-4 items-end gap-[2px]" aria-hidden="true"><span class="equalizer-bar" style="transform:scaleY(.3)"></span><span class="equalizer-bar" style="transform:scaleY(.3)"></span><span class="equalizer-bar" style="transform:scaleY(.3)"></span><span class="equalizer-bar" style="transform:scaleY(.3)"></span></span>

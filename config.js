@@ -21,8 +21,7 @@ window.WEDDING_CONFIG = {
     "assets/images/moments/moment-4.jpg",
     "assets/images/moments/moment-5.jpg",
     "assets/images/moments/moment-6.jpg",
-    "assets/images/moments/moment-7.jpg",
-    "assets/images/moments/moment-8.jpg"
+    "assets/images/moments/moment-7.jpg"
   ],
   scheduleEyebrow: "Wedding Schedule",
   scheduleTitle: "How it unfolds",

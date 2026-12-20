@@ -101,6 +101,18 @@ const musicIcon = document.getElementById("music-icon");
 const musicBars = document.getElementById("music-bars");
 music.src = config.musicFile;
 music.volume = 0.55;
+music.muted = true;
+
+const unlockMusic = () => {
+  music.muted = false;
+  music.volume = 0.55;
+  if (music.paused) {
+    music.play().catch(() => setMusicState(false));
+  }
+};
+
+window.addEventListener("pointerdown", unlockMusic, { once: true });
+window.addEventListener("keydown", unlockMusic, { once: true });
 
 const setMusicState = (playing) => {
   musicControl.setAttribute("aria-pressed", String(playing));
@@ -124,6 +136,8 @@ musicControl.addEventListener("click", async () => {
     return;
   }
   try {
+    music.muted = false;
+    music.volume = 0.55;
     await music.play();
   } catch (_) {
     setMusicState(false);
