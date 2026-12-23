@@ -63,9 +63,12 @@ if (calendarLink && config.calendarStart && config.calendarEnd) {
 setText("family-one-label", config.familyOneLabel);
 setText("family-two-label", config.familyTwoLabel);
 setText("family-one-detail", config.familyOneDetail);
+setText("family-one-grandparent-detail", config.familyOneGrandparentDetail);
 setText("family-two-detail", config.familyTwoDetail);
-setText("footer-text", config.footerText);
-const footerAddressLink = document.getElementById("footer-text");
+setText("family-two-grandparent-detail", config.familyTwoGrandparentDetail);
+setText("footer-date", config.footerDateText);
+setText("footer-venue", config.footerVenueText);
+const footerAddressLink = document.getElementById("footer-venue");
 if (footerAddressLink) footerAddressLink.href = config.locationUrl;
 document.title = config.pageTitle;
 
