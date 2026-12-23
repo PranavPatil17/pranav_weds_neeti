@@ -43,13 +43,13 @@ window.WEDDING_CONFIG = {
   rsvpEndpoint: "https://script.google.com/macros/s/AKfycbw5G_MXU0Jpb_1KkDsw1l36p51YbW2Z8iuFg0bIYoupcw15o8XmsuPzc8kZAOJCyRHc/exec",
   scheduleEvents: {
     dayOne: [
-      { time: "1:00 PM", title: "Engagement", description: "Ring Ceremony", side: "left", accent: "#d7799a", start: "2027-02-19T12:00:00+05:30", durationMinutes: 120 },
-      { time: "5:00 PM", title: "Phoolon Wali Holi", description: "Fun Games, Music, and Haldi", side: "right", accent: "#f4b52f", start: "2027-02-19T16:00:00+05:30", durationMinutes: 120 },
-      { time: "9:00 PM", title: "Bollywood Night", description: "Sangeet, Dance, and DJ night", side: "left", accent: "#5798d2", start: "2027-02-19T20:00:00+05:30", durationMinutes: 180 }
+      { time: "12:00 PM", title: "Engagement", description: "Ring Ceremony", side: "left", accent: "#d7799a", start: "2027-02-19T12:00:00+05:30", durationMinutes: 120 },
+      { time: "4:00 PM", title: "Phoolon Wali Haldi", description: "Fun Games, Music, and Haldi", side: "right", accent: "#f4b52f", start: "2027-02-19T16:00:00+05:30", durationMinutes: 120 },
+      { time: "8:00 PM", title: "Bollywood Night", description: "Sangeet, Dance, and DJ night", side: "left", accent: "#5798d2", start: "2027-02-19T20:00:00+05:30", durationMinutes: 180 }
     ],
     dayTwo: [
       { time: "1:00 PM", title: "Shubh Mangal Savdhan", description: "Mangalashtak, Saptpadi, and Varmala", side: "right", accent: "#d85d4f", start: "2027-02-20T13:00:00+05:30", durationMinutes: 120 },
-      { time: "9:00 PM", title: "Gala Dinner", description: "Reception party", side: "left", accent: "#62a27b", start: "2027-02-20T20:00:00+05:30", durationMinutes: 180 }
+      { time: "8:00 PM", title: "Gala Dinner", description: "Reception party", side: "left", accent: "#62a27b", start: "2027-02-20T20:00:00+05:30", durationMinutes: 180 }
     ]
   }
 };
