@@ -29,13 +29,11 @@ window.WEDDING_CONFIG = {
   dayTwoLabel: "Day Two",
   dayTwoDate: "Saturday, 20th February 2027",
   rsvpTitle: "Will we see you there?",
-  rsvpPrompt: "Kindly respond by 15th February 2027",
+  rsvpPrompt: "Kindly respond by 10th February 2027",
   familyOneLabel: "Neeti",
   familyTwoLabel: "Pranav",
   familyOneDetail: "Daughter of Mr. Vivek and Mrs. Kirti Bhavsar",
-  familyOneGrandparentDetail: "Granddaughter of Mr. Nemichand and Late Krishna Bhavsar",
   familyTwoDetail: "Son of Mr. Nagaraj and Mrs. Sunanda Patil",
-  familyTwoGrandparentDetail: "Grandson of Late Gokul and Late Mathurabai Patil",
   footerDateText: "19th – 20th February 2027",
   footerVenueText: "Ekatra Garden and Resort, Indore",
   rsvpLabel: "RSVP",
@@ -43,13 +41,15 @@ window.WEDDING_CONFIG = {
   rsvpEndpoint: "https://script.google.com/macros/s/AKfycbw5G_MXU0Jpb_1KkDsw1l36p51YbW2Z8iuFg0bIYoupcw15o8XmsuPzc8kZAOJCyRHc/exec",
   scheduleEvents: {
     dayOne: [
-      { time: "12:15 PM", title: "Engagement", description: "Ring Ceremony", side: "left", accent: "#d7799a", start: "2027-02-19T12:15:00+05:30", durationMinutes: 120 },
-      { time: "2:45 PM", title: "Phoolon Wali Haldi", description: "Fun Games, Music, and Haldi", side: "right", accent: "#f4b52f", start: "2027-02-19T14:45:00+05:30", durationMinutes: 120 },
-      { time: "7:45 PM", title: "Bollywood Night", description: "Sangeet, Dance, and DJ night", side: "left", accent: "#5798d2", start: "2027-02-19T19:45:00+05:30", durationMinutes: 180 }
+      { time: "10:00 AM", title: "Shri Ganesh Poojan, Mandap and Grahshanti", description: "", side: "left", accent: "#d7799a", start: "2027-02-19T10:00:00+05:30", durationMinutes: 120 },
+      { time: "12:10 PM", title: "The Official Beginning", description: "Ring Ceremony\nFollowed by lunch", side: "right", accent: "#f4b52f", start: "2027-02-19T12:10:00+05:30", durationMinutes: 120 },
+      { time: "2:00 PM", title: "Phoolon Wali Haldi", description: "Fun games and masti", side: "left", accent: "#5798d2", start: "2027-02-19T14:00:00+05:30", durationMinutes: 120 },
+      { time: "8:00 PM", title: "Bollywood Night", description: "Sangeet\nFollowed by dinner", side: "right", accent: "#62a27b", start: "2027-02-19T20:00:00+05:30", durationMinutes: 180 }
     ],
     dayTwo: [
-      { time: "12:35 PM", title: "Shubh Mangal Savdhan", description: "Mangalashtak, Saptpadi, and Varmala", side: "right", accent: "#d85d4f", start: "2027-02-20T12:35:00+05:30", durationMinutes: 120 },
-      { time: "8:00 PM", title: "Gala Dinner", description: "Reception party", side: "left", accent: "#62a27b", start: "2027-02-20T20:00:00+05:30", durationMinutes: 180 }
+      { time: "11:45 AM", title: "Baarat on Wheels", description: "Baarat Swagat", side: "left", accent: "#d85d4f", start: "2027-02-20T11:45:00+05:30", durationMinutes: 120 },
+      { time: "12:35 PM", title: "Saat Vachan", description: "Mangalashtak, Jai Mala and Saath Phere\nFollowed by lunch", side: "right", accent: "#5798d2", start: "2027-02-20T12:35:00+05:30", durationMinutes: 120 },
+      { time: "8:00 PM", title: "Gala Dinner", description: "Wedding Reception", side: "left", accent: "#62a27b", start: "2027-02-20T20:00:00+05:30", durationMinutes: 180 }
     ]
   }
 };

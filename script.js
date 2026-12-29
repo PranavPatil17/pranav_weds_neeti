@@ -34,15 +34,18 @@ Object.entries(config.scheduleEvents || {}).forEach(([dayKey, events]) => {
     const suffix = `${prefix}-${index + 1}`;
     setText(`${suffix}-time`, event.time);
     setText(`${suffix}-title`, event.title);
-    setText(`${suffix}-description`, event.description);
+    setText(`${suffix}-description`, event.description || "");
 
     const time = document.getElementById(`${suffix}-time`);
     const title = document.getElementById(`${suffix}-title`);
+    const description = document.getElementById(`${suffix}-description`);
     const article = time?.closest("article");
     if (article) {
       article.classList.add("event-card", "glass", "rounded-2xl", "p-5");
       article.style.setProperty("--event-accent", event.accent);
     }
+    description?.classList.toggle("hidden", !event.description);
+    description?.style.setProperty("white-space", "pre-line");
     time?.classList.add("event-time");
     title?.classList.add("event-title");
   });
@@ -63,9 +66,7 @@ if (calendarLink && config.calendarStart && config.calendarEnd) {
 setText("family-one-label", config.familyOneLabel);
 setText("family-two-label", config.familyTwoLabel);
 setText("family-one-detail", config.familyOneDetail);
-setText("family-one-grandparent-detail", config.familyOneGrandparentDetail);
 setText("family-two-detail", config.familyTwoDetail);
-setText("family-two-grandparent-detail", config.familyTwoGrandparentDetail);
 setText("footer-date", config.footerDateText);
 setText("footer-venue", config.footerVenueText);
 const footerAddressLink = document.getElementById("footer-venue");
