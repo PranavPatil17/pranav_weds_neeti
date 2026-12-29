@@ -41,15 +41,14 @@ window.WEDDING_CONFIG = {
   rsvpEndpoint: "https://script.google.com/macros/s/AKfycbw5G_MXU0Jpb_1KkDsw1l36p51YbW2Z8iuFg0bIYoupcw15o8XmsuPzc8kZAOJCyRHc/exec",
   scheduleEvents: {
     dayOne: [
-      { time: "10:00 AM", title: "Shri Ganesh Poojan, Mandap and Grahshanti", description: "", side: "left", accent: "#d7799a", start: "2027-02-19T10:00:00+05:30", durationMinutes: 120 },
-      { time: "12:10 PM", title: "The Official Beginning", description: "Ring Ceremony\nFollowed by lunch", side: "right", accent: "#f4b52f", start: "2027-02-19T12:10:00+05:30", durationMinutes: 120 },
-      { time: "2:00 PM", title: "Phoolon Wali Haldi", description: "Fun games and masti", side: "left", accent: "#5798d2", start: "2027-02-19T14:00:00+05:30", durationMinutes: 120 },
-      { time: "8:00 PM", title: "Bollywood Night", description: "Sangeet\nFollowed by dinner", side: "right", accent: "#62a27b", start: "2027-02-19T20:00:00+05:30", durationMinutes: 180 }
+      { time: "12:10 PM", title: "The Official Beginning", description: "Ring Ceremony", side: "left", accent: "#f4b52f", start: "2027-02-19T12:10:00+05:30", durationMinutes: 120 },
+      { time: "2:00 PM", title: "Phoolon Wali Haldi", description: "Fun games and masti", side: "right", accent: "#5798d2", start: "2027-02-19T14:00:00+05:30", durationMinutes: 120 },
+      { time: "8:00 PM", title: "Bollywood Night", description: "Sangeet", side: "left", accent: "#62a27b", start: "2027-02-19T20:00:00+05:30", durationMinutes: 180 }
     ],
     dayTwo: [
-      { time: "11:45 AM", title: "Baarat on Wheels", description: "Baarat Swagat", side: "left", accent: "#d85d4f", start: "2027-02-20T11:45:00+05:30", durationMinutes: 120 },
-      { time: "12:35 PM", title: "Saat Vachan", description: "Mangalashtak, Jai Mala and Saath Phere\nFollowed by lunch", side: "right", accent: "#5798d2", start: "2027-02-20T12:35:00+05:30", durationMinutes: 120 },
-      { time: "8:00 PM", title: "Gala Dinner", description: "Wedding Reception", side: "left", accent: "#62a27b", start: "2027-02-20T20:00:00+05:30", durationMinutes: 180 }
+      { time: "11:45 AM", title: "Baarat on Wheels", description: "Baarat Swagat", side: "right", accent: "#d85d4f", start: "2027-02-20T11:45:00+05:30", durationMinutes: 120 },
+      { time: "12:35 PM", title: "Saat Vachan", description: "Mangalashtak, Jai Mala and Saath Phere", side: "left", accent: "#5798d2", start: "2027-02-20T12:35:00+05:30", durationMinutes: 120 },
+      { time: "8:00 PM", title: "Gala Dinner", description: "Wedding Reception", side: "right", accent: "#62a27b", start: "2027-02-20T20:00:00+05:30", durationMinutes: 180 }
     ]
   }
 };
